@@ -1,10 +1,10 @@
 module github.com/chrisgavin/gh-dispatch
 
-go 1.26.7
+go 1.27
 
 require (
 	github.com/AlecAivazis/survey/v2 v2.3.7
-	github.com/cli/go-gh/v2 v2.17.0
+	github.com/cli/go-gh/v2 v2.17.1
 	github.com/cli/safeexec v1.0.1
 	github.com/go-git/go-git/v5 v5.19.4
 	github.com/hashicorp/go-retryablehttp v0.7.8
@@ -36,7 +36,7 @@ require (
 	github.com/kevinburke/ssh_config v1.6.0 // indirect
 	github.com/lucasb-eyer/go-colorful v1.4.1 // indirect
 	github.com/mattn/go-colorable v0.1.16 // indirect
-	github.com/mattn/go-isatty v0.0.22 // indirect
+	github.com/mattn/go-isatty v0.0.24 // indirect
 	github.com/mgutz/ansi v0.0.0-20200706080929-d51e80ef957d // indirect
 	github.com/muesli/termenv v0.16.0 // indirect
 	github.com/onsi/gomega v1.44.0 // indirect
